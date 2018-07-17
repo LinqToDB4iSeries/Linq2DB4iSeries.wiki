@@ -50,9 +50,9 @@ Setting MapGuidAsString="true" (or setting the parameter true in the constructor
 ## Caveats
 
 1. The SchemaProvider implementation only returns details of the objects within the library list configured in the connection string even if the iSeries configuration for the user has other default Libraries specified
-2. Any objects created using this provider (e.g. as the result of a Create table statement) will be created in the Library in the Default Collection connection string parameter.  If this is not specified then it will be created in the default library for the user account.
+2. Any objects created using this provider (e.g. as the result of a Create table statement) that do not have a schema explicitly set will be created in the Library in the Default Collection connection string parameter.  If this is not specified then it will be created in the default library for the user account.
 3. Transactions can only be used if journaling is set up on the table (file).  If the iSeries schema is created with a CREATE SCHEMA command then this will be set by default however if the schema is created using the iSeries commands then you will need to either add journaling to the table explicitly OR create a journal receiver called QSQJRN in the Library to have journaling automatically applied to each table.
-4. This is currently only working for .Net 4.0+
+4. This only works for .Net 4.5+
 
 
 
