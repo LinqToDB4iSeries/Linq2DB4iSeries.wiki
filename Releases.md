@@ -11,7 +11,7 @@ This release is compatible with V2.0.0 - 2.1.0 of Linq2Db
 ## Connection String
 The iSeries provider actually provides four providers to cater for the combinations of version (< 7.1 PTF 38 => ) and how Guids are mapped (version independent).  This has been activated by constructors parameters on the Provider or by config parameters.  This release has added a third way of specifying these by adding parameters to the Connection string.  This facilitates the Provider detector selecting the correct version based purely on the connection string.  If these options are specified differently then the ones specified in the connection string will be used if present.
 
-MinVer=7_1_38, 7_2 or 7_3 will generate the SKIP/FETCH syntax introduced in V7.1 PTF 38
+MinVer=7.1.38, 7.2 or 7.3 will generate the SKIP/FETCH syntax introduced in V7.1 PTF 38
 
 MapGuidAsString=true will generate Guids as strings rather than bit data
 
@@ -19,7 +19,7 @@ These extra parameters are removed **before** the connection string is applied t
 
 ### Example 
 
-Data Source=MYSERVER;User ID=LOGON;Password=PASSWORD;Library List=LINQ2DB73G;Default Collection=LINQ2DB73G;Naming=1;MinVer=7_1_38;MapGuidAsString=true
+Data Source=MYSERVER;User ID=LOGON;Password=PASSWORD;Library List=LINQ2DB73G;Default Collection=LINQ2DB73G;Naming=1;MinVer=7.1.38;MapGuidAsString=true
 
 
 
