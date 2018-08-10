@@ -1,6 +1,11 @@
+# Release Numbering
+The release number will follow the release number of Linq2DB that this package is compatible with.  The revision wil be specific to this package.
+
+e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
+
 # V2.2.0.3 10/08/2018
 * Checked compatibility with Linq2Db v2.2.0
-* Improved ProviderDetector
+* Improved ProviderDetector which will check which version of the iSeries it is running against.
 * Removed Dependency upon specific version of IBM.Data.DB2.iSeries.dll [#14](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/14)
 * Fixed and refactored LoadExpressions [#13](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/13)  
 * Enabled Cte's where compatible with iSeries
