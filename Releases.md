@@ -3,6 +3,9 @@ The release number will follow the release number of Linq2DB that this package i
 
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
+# V2.4.0.0 10/10/2018
+* Checked compatibility with Linq2Db v2.4.0
+
 # V2.2.0.3 10/08/2018
 * Checked compatibility with Linq2Db v2.2.0
 * Improved ProviderDetector which will check which version of the iSeries it is running against.
