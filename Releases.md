@@ -2,8 +2,11 @@
 The release number will follow the release number of Linq2DB that this package is compatible with.  The revision wil be specific to this package.
 
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
+# V2.6.0.0 15/12/2018
+* Modifications for compatibility with Linq2Db v2.6.0
+
 # V2.5.0.0 02/11/2018
-* Checked compatibility with Linq2Db v2.4.0
+* Checked compatibility with Linq2Db v2.5.0
 
 # V2.4.0.0 10/10/2018
 * Checked compatibility with Linq2Db v2.4.0
