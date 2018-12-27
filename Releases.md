@@ -6,7 +6,7 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 # V2.6.1.0 27/12/2018
 * Checked for compatibility with Linq2Db v2.6.1
 * changed Licence tag in NuSpec 
-* Added DBProviderFactory support (#29)
+* Added DBProviderFactory support ([#29](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/29))
 
 # V2.6.0.0 15/12/2018
 * Modifications for compatibility with Linq2Db v2.6.0
