@@ -32,7 +32,7 @@ The recommended provider is DB2Connect if a license can be obtained. Otherwise t
 
 For more info on IBM's comments on the ODBC and OleDb providers see: https://www.ibm.com/support/pages/oledb-ole-db-and-odbc-positioning
 
-For more info on provider see the [provider known issue and quirks wiki artice](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/wiki/Underlying-ADO-providers-known-issues-and-quirks)
+For more info on providers see the [provider known issue and quirks wiki artice](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/wiki/Underlying-ADO-providers-known-issues-and-quirks)
 
 ## Usage
 
