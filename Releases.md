@@ -3,6 +3,18 @@ The release number will follow the release number of Linq2DB that this package i
 
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
+# V3.1.6.0 21/11/2020
+
+* Added proper cast to NULL SqlValues
+* Added IMMEDIATE to truncate table clause
+* Handled table name when schema missing properly
+* Handled procedure schema calls for each provider
+* Fixed a bug where Data_Type was not retreived in procedure parameters
+* Removed all references to AccessClient .net provider from .net Standard build
+* Fixed Week function using iSeries embedded Week function instead of DayOfYear/7
+* Merge and NChar support in provider flags
+* Ported all tests from linq2db v3.1.6
+
 # V3.1.5.0 22/10/2020
 * Checked for compatibility with Linq2Db v3.1.5
 * Added support for .net Standard 2.0
