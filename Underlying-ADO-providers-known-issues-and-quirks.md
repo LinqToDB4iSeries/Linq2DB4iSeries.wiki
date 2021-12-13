@@ -14,6 +14,7 @@
 - x86 calls with parameters break with underlying provider error
 - Decfloats are truncated to smaller precision and scale
 - Chars are trimmed by the provider
+- Inline sql comments break the provider
 
 ## ODBC
 
