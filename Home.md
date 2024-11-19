@@ -8,9 +8,11 @@ It has been tested on iSeries v7.3 and 7.4 with IBM i Access Client Solutions 1.
 
 Installing the Linq2Db4iSeries NuGetPackage will automatically install the Linq2Db package.
 
-### Prerequisits
+### Prerequisites
 
 The IBM ADO.net providers are include with iSeries Access Client Solutions for Windows package(https://www-01.ibm.com/marketing/iwm/platform/mrs/assets?source=swg-ia) which will need to be installed onto each machine that runs the software. The DB2 ADO.net providers can be downloaded either as a full downlad with the IBM Data Server Client package (.net framework only) or through nuget as the IBM.Data.DB.Provider (.net framework) or the IBM.Data.DB2.Core (.net core).
+
+Note: IBM i Access for Windows 7.1 and earlier is not supported as documented [here](https://www.ibm.com/support/pages/ibm-i-access-windows). That includes the unofficial version of this driver on nuget under the name IBM.Data.DB2.iSeries.
 
 ### Providers
 
