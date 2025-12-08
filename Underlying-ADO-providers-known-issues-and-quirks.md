@@ -15,6 +15,7 @@
 - Decfloats are truncated to smaller precision and scale
 - Chars are trimmed by the provider
 - Inline sql comments break the provider
+- System.Data.OleDb v10.0.0 throws random COM related AccessViolationExceptions as of ACS 1.1.0.28. Prefer v9.0.11 or less.
 
 ## ODBC
 
