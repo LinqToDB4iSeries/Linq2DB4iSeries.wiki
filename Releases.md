@@ -19,6 +19,8 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
 # V5.1.0 22/3/2023
 * Updated for compatibility with Linq2Db v5.1.0
+* Properly supported new DataOptions configuration
+* Supported DateOnly
 
 # V5.0.0 24/2/2023
 * Updated for compatibility with Linq2Db v5.0.0
@@ -44,9 +46,13 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
 # V3.6.0 9/12/2021
 * Updated for compatibility with Linq2Db v3.6.0
+* Added SourceLink support
 
 # V3.3.0 19/11/2021
 * Updated for compatibility with Linq2Db v3.3.0
+
+# V3.1.6.1 10/1/2021
+* Fixed optimizer always reverting to ROW_NUMBER instead of LIMIT/OFFSET
 
 # V3.1.6.0 21/11/2020
 * Added proper cast to NULL SqlValues
