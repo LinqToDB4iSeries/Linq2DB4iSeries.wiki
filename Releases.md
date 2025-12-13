@@ -3,8 +3,52 @@ The release number will follow the release number of Linq2DB that this package i
 
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
-# V3.1.6.0 21/11/2020
+# V6.0.0 13/12/2025
+* Updated for compatibility with Linq2Db v6.0.0
+* Improvemens to WHERE EXISTS clauses
+* Added OverridingSystemValue hint
+* Fixed an issue with DB2 stored procedure calls
+* Addded connection string sanitization ability
+* Improved setup API
 
+# V5.4.0 26/3/2024
+* Updated for compatibility with Linq2Db v5.4.1
+
+# V5.1.1 2/4/2023
+* Updated for compatibility with Linq2Db v5.1.1
+
+# V5.1.0 22/3/2023
+* Updated for compatibility with Linq2Db v5.1.0
+
+# V5.0.0 24/2/2023
+* Updated for compatibility with Linq2Db v5.0.0
+
+# V4.4.1 6/2/2023
+* Updated for compatibility with Linq2Db v4.4.1
+
+# V4.3.0 6/10/2022
+* Updated for compatibility with Linq2Db v4.3.0
+
+# V4.2.0 22/9/2022
+* Updated for compatibility with Linq2Db v4.2.0
+* Improved performance of AttributeMetadataReader
+
+# V4.0.1.1 18/9/2022
+* Fixed an issue with ODBC stored procedure calls
+
+# V4.0.1 1/6/2022
+* Updated for compatibility with Linq2Db v4.0.1
+
+# V3.7.0 29/5/2022
+* Updated for compatibility with Linq2Db v3.7.0
+
+# V3.6.0 9/12/2021
+* Updated for compatibility with Linq2Db v3.6.0
+
+# V3.3.0 19/11/2021
+* Updated for compatibility with Linq2Db v3.3.0
+
+# V3.1.6.0 21/11/2020
 * Added proper cast to NULL SqlValues
 * Added IMMEDIATE to truncate table clause
 * Handled table name when schema missing properly
@@ -20,19 +64,19 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 * Added support for .net Standard 2.0
 * Added support for OleDb, ODBC and DB2(DB2Connect) providers
 * Added AccessClient native .net provider provider specific bulk copy
-* Many compatobility fixes and improvements.
+* Many compatibility fixes and improvements.
 
 # V2.9.2.0 03/09/2019
-* Checked for compatibility with Linq2Db v2.9.2
+* Updated for compatibility with Linq2Db v2.9.2
 
 # V2.9.0.0 03/09/2019
-* Checked for compatibility with Linq2Db v2.9.0
+* Updated for compatibility with Linq2Db v2.9.0
 
 # V2.7.0.0 03/05/2019
-* Checked for compatibility with Linq2Db v2.7.0
+* Updated for compatibility with Linq2Db v2.7.0
 
 # V2.6.1.0 27/12/2018
-* Checked for compatibility with Linq2Db v2.6.1
+* Updated for compatibility with Linq2Db v2.6.1
 * changed Licence tag in NuSpec 
 * Added DBProviderFactory support ([#29](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/29))
 
@@ -40,13 +84,13 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 * Modifications for compatibility with Linq2Db v2.6.0
 
 # V2.5.0.0 02/11/2018
-* Checked compatibility with Linq2Db v2.5.0
+* Updated compatibility with Linq2Db v2.5.0
 
 # V2.4.0.0 10/10/2018
-* Checked compatibility with Linq2Db v2.4.0
+* Updated compatibility with Linq2Db v2.4.0
 
 # V2.2.0.3 10/08/2018
-* Checked compatibility with Linq2Db v2.2.0
+* Updated compatibility with Linq2Db v2.2.0
 * Improved ProviderDetector which will check which version of the iSeries it is running against.
 * Removed Dependency upon specific version of IBM.Data.DB2.iSeries.dll [#14](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/14)
 * Fixed and refactored LoadExpressions [#13](https://github.com/LinqToDB4iSeries/Linq2DB4iSeries/issues/13)  
