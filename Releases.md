@@ -3,6 +3,9 @@ The release number will follow the release number of Linq2DB that this package i
 
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
+# V6.1.0 15/12/2025
+* Updated for compatibility with Linq2Db v6.1.0
+
 # V6.0.0 13/12/2025
 * Updated for compatibility with Linq2Db v6.0.0
 * Improvemens to WHERE EXISTS clauses
