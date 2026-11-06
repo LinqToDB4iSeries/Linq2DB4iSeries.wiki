@@ -6,8 +6,7 @@
 ## DB2 driver via DB2Connect license
 
 - License file needs to be copied to {executable path}\clidriver\license folder - or installed with "db2licm -a <license_file>" for the full package installation.
-- A lot of Merge calls break with an unspecified system error. Older versions of ODBC driver had that issue that was fixed. Assuming 11.5 (2.x upwards for core) fixes this issue. Need a valid 11.5 or later license to verify.
-- ProviderSpecific bulk copy method seems to be very slow on 11.1
+- Some Merge based upsert calls break with an unspecified system error on the host while preparing when an identical query is executed on a recreated local table with the same name. Older versions of ODBC driver had a similar issue that was fixed. It is possible 11.5 or later (2.x upwards for core) might fix this issue, but it could be a host error related to the job types DB2 Connect uses. Need a valid 11.5 or later license to verify.
 
 ## OleDb
 
@@ -15,7 +14,7 @@
 - Decfloats are truncated to smaller precision and scale
 - Chars are trimmed by the provider by default, overriden with connection string option
 - Inline sql comments break the provider
-- System.Data.OleDb v10.0.0 throws random COM related AccessViolationExceptions as of ACS 1.1.0.28. Prefer v9.0.11 or less.
+- System.Data.OleDb v10.0.0 introduced a bug that throws random COM related AccessViolationExceptions: https://github.com/dotnet/runtime/issues/125221. Fix is planned for v11, prefer v9 until it is released.
 
 ## ODBC
 
