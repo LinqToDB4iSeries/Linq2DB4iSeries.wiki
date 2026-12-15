@@ -2,7 +2,7 @@
 The release number will follow the release number of Linq2DB that this package is compatible with.  The revision wil be specific to this package.
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 
-#V6.6.0
+# V6.6.0
 - Compatibility with linq2db V6.6.0
 - Fixed provider specific bulk copy falling back to multiple rows on unused data connections.
 - Optimized parameter and Null casting to avoid unnessecary casts.
@@ -10,7 +10,7 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 - Improved test coverage
 - Support for LinqToDB.Identity
 
-#V6.5.1
+# V6.5.1
 - Upgraded to linq2db 6.5.1
 - Included missing Serial.runsettings
 - Added AGENTS file and skill for linq2db upgrade preparation
@@ -27,7 +27,7 @@ e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
 - Add OleDbNumericReader to handle DBTYPE_NUMERIC values for OleDb
 - Enhance DB2iSeriesSqlBuilder to handle temporary table options
 
-#V6.5.0
+# V6.5.0
 - Upgraded to linq2db v6.5.0
 
 # V6.3.0
