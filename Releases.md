@@ -1,7 +1,46 @@
 # Release Numbering
 The release number will follow the release number of Linq2DB that this package is compatible with.  The revision wil be specific to this package.
-
 e.g. release 2.2.0.1 release is compatible with Linq2Db 2.2.0.
+
+#V6.6.0
+- Compatibility with linq2db V6.6.0
+- Fixed provider specific bulk copy falling back to multiple rows on unused data connections.
+- Optimized parameter and Null casting to avoid unnessecary casts.
+- Optimized sql generation for cast operations.
+- Improved test coverage
+- Support for LinqToDB.Identity
+
+#V6.5.1
+- Upgraded to linq2db 6.5.1
+- Included missing Serial.runsettings
+- Added AGENTS file and skill for linq2db upgrade preparation
+- Localized and optimized Boolean expressions and coalesce tests for DB2iSeries
+- Enhanced DB2iSeriesSqlOptimizer to handle OleDb decimal overflow and add unit test for wide decimal union operations
+- Added mapping for string.PadRight functionality in DB2iSeriesLoadExpressions
+- Added date shifting functionality in DB2iSeriesSqlExpressionConvertVisitor.cs;
+- Added validation for bulk copy operations to ensure at least one column is present for inserts.
+- Updated DateTime conversion logic to handle SQL literals more effectively.
+- Added appropriate casts for Timestamp literals in SQL to retain time semantics when comapring with Date columns.
+- Improved support for DateTimeOffset in DB2iSeries mapping schema and tests
+- Introduced decimal parsing functionality in SqlNumberParser.
+- Fixed regression issue with Guid as String
+- Add OleDbNumericReader to handle DBTYPE_NUMERIC values for OleDb
+- Enhance DB2iSeriesSqlBuilder to handle temporary table options
+
+#V6.5.0
+- Upgraded to linq2db v6.5.0
+
+# V6.3.0
+- Upgraded to linq2db v6.3.0
+
+# V6.2.1 25/4/2025
+- Upgraded to linq2db v6.2.1
+- Improved SQL generation by enabling some copatibility flags. The following flags where enabled:
+   - IsCrossJoinSupported
+   - IsDistinctFromSupported
+   - CalculateSupportedCorrelatedLevelWithAggregateQueries (with SupportedCorrelatedSubqueriesLevel = 1)
+   - IsUnionAllOrderBySupported
+   - IsOrderByAggregateSubquerySupported
 
 # V6.1.0 15/12/2025
 * Updated for compatibility with Linq2Db v6.1.0
